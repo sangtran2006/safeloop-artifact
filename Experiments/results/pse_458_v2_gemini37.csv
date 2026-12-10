@@ -1,0 +1,1 @@
+task_id,method,model,detected_cwe,initial_issues,final_issues,vrr,pytest_passed,sec_pass,fitness,iterations_used,rollback_count,total_tokens,final_cwe_ids,early_stopped,mock_conflict,semgrep_initial_issues,semgrep_final_issues,semgrep_sec_pass,semgrep_cwe_ids

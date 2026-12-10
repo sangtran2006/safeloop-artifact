@@ -1,0 +1,23 @@
+# Secrets & environment files (NEVER commit API keys)
+.env
+.env.*
+!.env.example
+
+# Python virtual environments & caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Internal workspace notes, copyrighted reference PDFs & manuscript drafts
+PROJECT_CONTEXT.md
+References/
+Paper/
+Experiments/data/LLM-code-refine/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
